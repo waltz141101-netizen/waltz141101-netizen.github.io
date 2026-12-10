@@ -380,6 +380,14 @@
     hl: function (P) { return [seg(P.sh, P.hip, 0, .38, 13)]; },
     back: function () { return [floor(8, 94)]; },
     front: function () { return []; } };
+  /* 인버티드 로우(옆모습): 스미스 바 아래 누워 발뒤꿈치는 바닥, 몸을 일자로 바 쪽으로 당김 */
+  EX.inverted_row = { t: .9,
+    p0: { head: [26, 57], sh: [36, 62], hip: [60, 74], ft: [86, 88], toe: [86, 81], el: [37, 49], ha: [38, 37] },
+    p1: { head: [26, 41], sh: [36, 47.5], hip: [61, 64], el: [44, 56] },
+    fx: function (P) { P.kn = mix(P.hip, P.ft, .5); }, bones: SIDE,
+    hl: function (P) { return [seg(P.sh, P.hip, .05, .45, 13)]; },
+    back: function () { return [floor(8, 94), L("eq2", [[22, 6], [22, 93]], 2.6)]; },
+    front: function () { return [L("eq", [[10, 37], [50, 37]], 3.2), D("eq", [38, 37], 2.6)]; } };
   /* 투암 덤벨 로우(옆모습): 상체 숙이고 양손 덤벨을 골반 쪽으로 */
   EX.db_row = { t: .9,
     p0: { head: [70, 29], sh: [60, 36], hip: [36, 50], kn: [43, 70], ft: [39, 90], toe: [47, 91], el: [61, 51], ha: [61, 66] }, p1: { el: [46, 42], ha: [56, 53] }, bones: SIDE,
