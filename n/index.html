@@ -14,7 +14,8 @@
 <meta property="og:image" content="https://waltz141101-netizen.github.io/n/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<link rel="manifest" href="manifest.webmanifest">
+<script>/* 2026-12-24 아이폰 '홈 화면에 추가' → "주소가 올바르지 않아요" 고침: manifest의 start_url(/n/)엔 회원 주소(?u=)가 없고, 홈 화면 앱은 사파리와 저장소가 달라 마지막 회원 기억(ptnote:last_u)도 비어 있음 → 아이폰·아이패드는 manifest를 빼서 지금 주소(?u= 포함) 그대로 홈 화면에 저장되게. 안드로이드는 앱 설치용으로 그대로 둠 */
+(function(){var ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);if(!ios)document.write('<link rel="manifest" href="manifest.webmanifest">');})();</script>
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
